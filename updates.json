@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "headout-feedback@headout.com": {
+      "updates": [
+        {
+          "version": "2.0.1",
+          "update_link": "https://addons.mozilla.org/firefox/downloads/latest/3021204/addon-3021204-latest.xpi"
+        }
+      ]
+    }
+  }
+}
